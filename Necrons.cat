@@ -150,6 +150,11 @@
         <categoryLink name="Configuration" id="ef79-6274-8e48-fc4b" primary="true" targetId="525f-0a42-3f5c-5613"/>
       </categoryLinks>
     </entryLink>
+    <entryLink name="Skorpekh Destroyers" id="a6d3-d7c1-4815-9760" hidden="false" import="true" targetId="97bb-6981-f904-29d7" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack" id="aef2-a30e-bbdc-d746" hidden="false" primary="false" targetId="74fe-37c3-fbbf-849e"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <profileTypes>
     <profileType name="Manifestation of Power" id="2a28-0f9d-db03-1682" hidden="false">

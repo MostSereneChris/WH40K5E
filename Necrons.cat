@@ -3081,6 +3081,7 @@ Roll a D6. If the result is 4 or more, then either a Weapon Destroyed result or 
             <infoLink name="Reanimation Protocols" id="6125-c36a-1f55-09ad" hidden="false" targetId="fb34-58b6-d306-faa2" type="rule"/>
             <infoLink name="Cavalry" id="660c-d028-c680-a7d7" hidden="false" targetId="924e-8c5b-f48b-a6da" type="rule"/>
             <infoLink name="Preferred Enemy" id="fc8a-d5f1-d88a-4e56" hidden="false" targetId="1d62-9aab-05fd-0a35" type="profile"/>
+            <infoLink name="Furious Charge" id="987b-0103-7c69-efb1" hidden="false" targetId="8f63-946f-5992-31e0" type="profile"/>
           </infoLinks>
           <profiles>
             <profile name="Skorpekh Destroyer" id="8a72-0f97-130f-89f1" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
@@ -3099,6 +3100,40 @@ Roll a D6. If the result is 4 or more, then either a Weapon Destroyed result or 
             <profile name="Hyperphase Thresher" id="cd6c-e244-fef7-2774" hidden="false" noindex="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Ability" typeId="2113-98a2-4376-a94c">A Hyperphase Thresher is a power weapon</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Skorpekh Destroyer with Hyperphase Reap-blade" id="6a03-d15c-e1a0-5880" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="4159-35db-c3d0-9c2c" field="selections" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="45"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Furious Charge" id="ce7a-9afc-fbd4-51c5" hidden="false" targetId="8f63-946f-5992-31e0" type="profile"/>
+            <infoLink name="Preferred Enemy" id="d0a3-4c32-bac2-a271" hidden="false" targetId="1d62-9aab-05fd-0a35" type="profile"/>
+            <infoLink name="Cavalry" id="4c34-0222-5be8-c9ed" hidden="false" targetId="924e-8c5b-f48b-a6da" type="rule"/>
+            <infoLink name="Reanimation Protocols" id="8778-c113-c10b-2ecf" hidden="false" targetId="fb34-58b6-d306-faa2" type="rule"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Skorpekh Destroyer with Hyperphase Reap-blade" id="42e4-6dd1-149a-2d43" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+              <characteristics>
+                <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+                <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+                <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+                <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+                <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+                <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+                <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">+3</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Hyperphase Reap-blade" id="3459-9b6c-b63c-ccbc" hidden="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
+              <characteristics>
+                <characteristic name="Ability" typeId="2113-98a2-4376-a94c">A Hyperphase Reap-blade counts as a Warscythe</characteristic>
               </characteristics>
             </profile>
           </profiles>

@@ -3071,6 +3071,9 @@ Roll a D6. If the result is 4 or more, then either a Weapon Destroyed result or 
     <selectionEntry name="Skorpekh Destroyers" id="97bb-6981-f904-29d7" hidden="false" import="true" type="unit">
       <selectionEntries>
         <selectionEntry name="Skorpekh Destroyer" id="ca79-fa94-4c01-79fb" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="1f64-2f74-c751-164a" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
           <costs>
             <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
           </costs>

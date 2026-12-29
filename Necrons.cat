@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Necrons" id="6360-ab90-4c59-ba46" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="2" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Necrons" id="6360-ab90-4c59-ba46" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="2" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <entryLinks>
     <entryLink name="Imotekh The Stormlord" id="946b-5347-db62-2bc3" hidden="false" import="true" targetId="f113-adfe-faf5-9b5d" type="selectionEntry">
       <categoryLinks>
@@ -3060,6 +3060,40 @@ Roll a D6. If the result is 4 or more, then either a Weapon Destroyed result or 
               </selectionEntries>
             </selectionEntryGroup>
           </selectionEntryGroups>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Skorpekh Destroyers" id="97bb-6981-f904-29d7" hidden="false" import="true" type="unit">
+      <selectionEntries>
+        <selectionEntry name="Skorpekh Destroyer" id="ca79-fa94-4c01-79fb" hidden="false" import="true" type="model">
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Reanimation Protocols" id="6125-c36a-1f55-09ad" hidden="false" targetId="fb34-58b6-d306-faa2" type="rule"/>
+            <infoLink name="Cavalry" id="660c-d028-c680-a7d7" hidden="false" targetId="924e-8c5b-f48b-a6da" type="rule"/>
+            <infoLink name="Preferred Enemy" id="fc8a-d5f1-d88a-4e56" hidden="false" targetId="1d62-9aab-05fd-0a35" type="profile"/>
+          </infoLinks>
+          <profiles>
+            <profile name="Skorpekh Destroyer" id="8a72-0f97-130f-89f1" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+              <characteristics>
+                <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+                <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+                <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+                <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+                <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+                <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+                <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">+3</characteristic>
+              </characteristics>
+            </profile>
+            <profile name="Hyperphase Thresher" id="cd6c-e244-fef7-2774" hidden="false" noindex="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
+              <characteristics>
+                <characteristic name="Ability" typeId="2113-98a2-4376-a94c">A Hyperphase Thresher is a power weapon</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
